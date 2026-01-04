@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script defer src="index.js"></script>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div>
+        <input id="ipName" type="text">
+        <input id="ipMarks" type="text">
+        <button id="ip">Add student</button>
+
+        <table>
+            <tr>
+                <th>Name</th>
+                <th>Marks</th>
+            </tr>
+            <tbody id="table"></tbody>
+        </table>
+
+        <button id="btn">Sort by marks</button>
+
+        <table class="display-none" id="sortedTableParent">
+            <tr>
+                <th>Name</th>
+                <th>Marks</th>
+            </tr>
+            <tbody id="sortedTable"></tbody>
+        </table>
+    </div>
+
+    <div>
+        <input type="text" id="ip2" placeholder="Search By name">
+        <table>
+            <tr>
+                <th>Name</th>
+                <th>Marks</th>
+            </tr>
+            <tbody id="searchResult"></tbody>
+        </table>
+    </div>
+</body>
+</html>

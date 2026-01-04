@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.centerDiv{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#div{
+    height: 100vh;
+}
+
+#innerDiv{
+    border: 1px solid black;
+    height: 50% ;
+    width: 50%;
+    background-color: #FCC6BB;
+    border-radius: 10px;
+}
+
+#btn{
+    margin-left: 40px;
+}
+
+.display-none{
+    display: none;
+}
+
+h1{
+    margin-bottom: 30px;
+}
